@@ -1,0 +1,75 @@
+# Compiled object files
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executable files
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.stackdump
+
+# CMake build directory
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Rust target directory
+target/
+
+# Rust Cargo files
+**/Cargo.lock
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Python virtual environments
+.env
+.venv
+
+# Python egg files
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Go build artifacts
+*.exe
+*.out
+*.test
+
+# Go vendor directory
+vendor/
+
+# General backup files
+*.bak
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# executable files
+mem-metrics/model_mem_metrics
